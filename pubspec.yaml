@@ -1,0 +1,41 @@
+name: localgo
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  dio: ^5.11.1
+  firebase_core: ^5.1.0
+  firebase_messaging: ^17.0.1
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  flutter_riverpod: ^3.5.0
+  flutter_secure_storage: ^11.2.0
+  geolocator: ^14.1.2
+  go_router: ^18.1.4
+  google_mobile_ads: ^8.0.0
+  google_sign_in: ^7.2.0
+  image_picker: ^1.2.4
+  intl: ^0.20.2
+  latlong2: ^0.10.1
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  sign_in_with_apple: ^8.2.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  generate: true
+  uses-material-design: true
